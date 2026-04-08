@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Accenture-Developer-Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A29A6F81-B33B-475A-A2AC-FDB2E05C1631}|Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj|c:\\accenture-developer-test\\accenture-developer-test.tests\\brewservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A29A6F81-B33B-475A-A2AC-FDB2E05C1631}|Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj|solutionrelative:accenture-developer-test.tests\\brewservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\application\\services\\brewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\application\\services\\brewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\application\\services\\ibrewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\application\\services\\ibrewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\infrastructure\\datetimeproviderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\infrastructure\\datetimeproviderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\infrastructure\\idatetimeproviderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\infrastructure\\idatetimeproviderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\infrastructure\\ibrewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\infrastructure\\ibrewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A29A6F81-B33B-475A-A2AC-FDB2E05C1631}|Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj|c:\\accenture-developer-test\\accenture-developer-test.tests\\coffeeendpointtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A29A6F81-B33B-475A-A2AC-FDB2E05C1631}|Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj|solutionrelative:accenture-developer-test.tests\\coffeeendpointtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A29A6F81-B33B-475A-A2AC-FDB2E05C1631}|Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj|c:\\accenture-developer-test\\accenture-developer-test.tests\\accenture-developer-test.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A29A6F81-B33B-475A-A2AC-FDB2E05C1631}|Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj|solutionrelative:accenture-developer-test.tests\\accenture-developer-test.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\infrastructure\\brewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\infrastructure\\brewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\controllers\\coffeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\controllers\\coffeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\domain\\models\\brewresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\domain\\models\\brewresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\domain\\enums\\brewstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\domain\\enums\\brewstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|c:\\accenture-developer-test\\accenture-developer-test\\accenture-developer-test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3016CBE6-272D-4592-B185-0134F1C14624}|Accenture-Developer-Test\\Accenture-Developer-Test.csproj|solutionrelative:accenture-developer-test\\accenture-developer-test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CoffeeEndpointTests.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test.Tests\\CoffeeEndpointTests.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test.Tests\\CoffeeEndpointTests.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test.Tests\\CoffeeEndpointTests.cs",
+              "RelativeToolTip": "Accenture-Developer-Test.Tests\\CoffeeEndpointTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T23:44:21.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BrewServiceTests.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test.Tests\\BrewServiceTests.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test.Tests\\BrewServiceTests.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test.Tests\\BrewServiceTests.cs",
+              "RelativeToolTip": "Accenture-Developer-Test.Tests\\BrewServiceTests.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T23:20:44.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BrewService.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Application\\Services\\BrewService.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Application\\Services\\BrewService.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Application\\Services\\BrewService.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Application\\Services\\BrewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:53:14.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBrewRepository.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\IBrewRepository.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Infrastructure\\IBrewRepository.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\IBrewRepository.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Infrastructure\\IBrewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:10:50.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDateTimeProviderRepository.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\IDateTimeProviderRepository.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Infrastructure\\IDateTimeProviderRepository.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\IDateTimeProviderRepository.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Infrastructure\\IDateTimeProviderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:46:12.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DateTimeProviderRepository.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\DateTimeProviderRepository.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Infrastructure\\DateTimeProviderRepository.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\DateTimeProviderRepository.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Infrastructure\\DateTimeProviderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:46:44.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBrewService.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Application\\Services\\IBrewService.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Application\\Services\\IBrewService.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Application\\Services\\IBrewService.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Application\\Services\\IBrewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:53:06.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Accenture-Developer-Test.Tests",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj",
+              "RelativeToolTip": "Accenture-Developer-Test.Tests\\Accenture-Developer-Test.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T23:17:10.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BrewRepository.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\BrewRepository.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Infrastructure\\BrewRepository.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Infrastructure\\BrewRepository.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Infrastructure\\BrewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:11:05.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Program.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Program.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Program.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:49:59.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BrewResult.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Domain\\Models\\BrewResult.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Domain\\Models\\BrewResult.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Domain\\Models\\BrewResult.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Domain\\Models\\BrewResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:59:47.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BrewStatus.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Domain\\Enums\\BrewStatus.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Domain\\Enums\\BrewStatus.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Domain\\Enums\\BrewStatus.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Domain\\Enums\\BrewStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:02:37.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Accenture-Developer-Test",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Accenture-Developer-Test.csproj",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Accenture-Developer-Test.csproj",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Accenture-Developer-Test.csproj",
+              "RelativeToolTip": "Accenture-Developer-Test\\Accenture-Developer-Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T21:51:50.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CoffeeController.cs",
+              "DocumentMoniker": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Controllers\\CoffeeController.cs",
+              "RelativeDocumentMoniker": "Accenture-Developer-Test\\Controllers\\CoffeeController.cs",
+              "ToolTip": "C:\\Accenture-Developer-Test\\Accenture-Developer-Test\\Controllers\\CoffeeController.cs",
+              "RelativeToolTip": "Accenture-Developer-Test\\Controllers\\CoffeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:51:43.11Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
